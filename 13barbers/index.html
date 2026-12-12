@@ -5,112 +5,273 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>13Barbers Barber Shop · Barbearia em Braga</title>
-<meta name="description" content="13Barbers Barber Shop — barbearia em Braga. Corte, barba e marcações pelo WhatsApp.">
+<meta name="description" content="13Barbers Barber Shop — barbearia em Braga com 5,0★ no Google. Corte, barba e marcação rápida pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="13Barbers Barber Shop · Barbearia em Braga">
+<meta property="og:description" content="5,0★ com 66 avaliações no Google. Marque o seu corte pelo WhatsApp.">
+<meta property="og:image" content="https://pauloramiler91-a11y.github.io/amostras/img/og.jpg">
+<meta property="og:url" content="https://pauloramiler91-a11y.github.io/amostras/13barbers/">
+<meta name="theme-color" content="#0f0f10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BarberShop", "name": "13Barbers Barber Shop", "telephone": "+351910608451", "image": "https://pauloramiler91-a11y.github.io/amostras/img/og.jpg", "address": {"@type": "PostalAddress", "streetAddress": "Calçada Real 30", "addressLocality": "Braga", "addressCountry": "PT"}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": 66}}</script>
 <style>
-:root{--cor:#4a6fa5;--fundo:#111214;--cartao:#1a1c1f;--texto:#ecebe8;--suave:#a5a39e}
+:root{--cor:#4a6fa5;--fundo:#0f0f10;--cartao:#18181a;--linha:#2a2a2d;--texto:#f1efe9;--suave:#a9a69f}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.6}
-a{color:inherit}
-.demo{background:#fff3cd;color:#5c4400;font-size:.82rem;text-align:center;padding:.5rem 1rem}
-.topo{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:.9rem 1.25rem;background:rgba(17,18,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid #26282c}
-.marca{font-family:Oswald,sans-serif;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none}
+body{font-family:Inter,system-ui,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 1.5rem}
+.serif{font-family:"Playfair Display",Georgia,serif}
+.demo{background:#1d1b16;color:#d9c9a3;font-size:.78rem;text-align:center;padding:.45rem 1rem;border-bottom:1px solid #2e2a20}
+/* topo */
+.topo{position:fixed;left:0;right:0;top:0;z-index:20;transition:background .3s}
+.topo.solido{background:rgba(15,15,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.topo.solido .wrap{padding-top:.6rem;padding-bottom:.6rem}
+.topo .wrap{padding-top:1rem;padding-bottom:1rem;transition:padding .3s;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.marca{font-family:"Playfair Display",serif;font-size:1.35rem;font-weight:700;letter-spacing:.01em}
 .marca span{color:var(--cor)}
-.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--cor);color:#111;font-weight:600;text-decoration:none;padding:.8rem 1.3rem;border-radius:999px;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn.pequeno{padding:.5rem 1rem;font-size:.9rem}
+.menu{display:flex;gap:1.8rem;font-size:.92rem;color:#d6d3cc}
+.menu a:hover{color:var(--cor)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;background:var(--cor);color:#111;font-weight:600;padding:.85rem 1.5rem;border-radius:6px;transition:transform .15s,box-shadow .15s;border:0;cursor:pointer;font-size:.98rem}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px -10px var(--cor)}
 .btn svg{width:20px;height:20px}
-.heroi{min-height:78vh;display:grid;place-items:center;text-align:center;padding:4rem 1.25rem;
- background:radial-gradient(ellipse at top,color-mix(in srgb,var(--cor) 28%,transparent),transparent 60%),
- repeating-linear-gradient(135deg,#15161a 0 14px,#121316 14px 28px)}
-.heroi h1{font-family:Oswald,sans-serif;font-size:clamp(2.6rem,9vw,5.2rem);line-height:1.05;text-transform:uppercase;letter-spacing:.02em}
-.heroi p{color:var(--suave);max-width:34rem;margin:1rem auto 2rem;font-size:1.1rem}
-.estrelas{display:inline-flex;align-items:center;gap:.5rem;background:#1f2124;border:1px solid #2d3034;border-radius:999px;padding:.4rem 1rem;margin-bottom:1.5rem;font-size:.95rem}
-.estrelas b{color:#f5c518;letter-spacing:.1em}
-section{padding:4.5rem 1.25rem;max-width:1000px;margin:0 auto}
-h2{font-family:Oswald,sans-serif;font-size:2rem;text-transform:uppercase;margin-bottom:.4rem}
-h2+p{color:var(--suave);margin-bottom:2rem}
-.servicos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
-.servico{background:var(--cartao);border:1px solid #26282c;border-radius:14px;padding:1.5rem}
-.servico h3{font-size:1.1rem;margin-bottom:.3rem}
-.servico p{color:var(--suave);font-size:.95rem}
-.preco{color:var(--cor);font-weight:600;margin-top:.8rem;display:block}
-.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem}
-.foto{aspect-ratio:1;border-radius:12px;display:grid;place-items:center;color:#ffffff88;font-size:.8rem;text-align:center;padding:1rem;
- background:linear-gradient(135deg,color-mix(in srgb,var(--cor) 45%,#111),#1b1c20)}
-.nota-fotos{color:var(--suave);font-size:.85rem;margin-top:.8rem}
-.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
-.horario{background:var(--cartao);border:1px solid #26282c;border-radius:14px;padding:1.5rem}
-.horario div{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid #26282c}
-.horario div:last-child{border:0}
-.horario span:last-child{color:var(--suave);text-align:right}
-iframe{width:100%;height:100%;min-height:260px;border:0;border-radius:14px;filter:grayscale(.3)}
-.cta{text-align:center;background:var(--cartao);border-radius:20px;padding:3rem 1.5rem;margin:0 1.25rem 4rem}
-.cta h2{margin-bottom:1rem}
-footer{text-align:center;color:var(--suave);font-size:.85rem;padding:2rem 1rem 6rem;border-top:1px solid #26282c}
-.flutuante{position:fixed;right:1rem;bottom:1rem;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px #0008;z-index:9}
-.flutuante svg{width:30px;height:30px;fill:#fff}
+.btn.linha{background:transparent;color:var(--texto);border:1px solid #ffffff55}
+.btn.linha:hover{border-color:var(--cor);box-shadow:none}
+.btn.peq{padding:.55rem 1.05rem;font-size:.88rem}
+/* herói */
+.heroi{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:8rem 0 5rem;
+ background:linear-gradient(180deg,rgba(10,10,11,.55) 0%,rgba(10,10,11,.35) 40%,rgba(10,10,11,.96) 100%),url("../img/heroi.jpg") center/cover no-repeat}
+.selo{display:inline-flex;align-items:center;gap:.6rem;background:rgba(15,15,16,.7);border:1px solid #ffffff22;backdrop-filter:blur(6px);padding:.45rem .9rem;border-radius:999px;font-size:.88rem;margin-bottom:1.4rem}
+.selo b{color:#f5c518;letter-spacing:.08em}
+.estado{display:inline-flex;align-items:center;gap:.45rem;font-size:.88rem;margin-left:.4rem}
+.estado i{width:8px;height:8px;border-radius:50%;background:#888;display:inline-block}
+.estado.aberto i{background:#3ddc84;box-shadow:0 0 0 4px #3ddc8433}
+.estado.fechado i{background:#e5534b}
+.heroi h1{font-size:clamp(2.8rem,8vw,5.6rem);line-height:1.02;max-width:14ch;margin-bottom:1.2rem}
+.heroi p{color:#d6d3cc;font-size:1.15rem;max-width:36rem;margin-bottom:2.2rem}
+.acoes{display:flex;flex-wrap:wrap;gap:.8rem}
+/* faixa de números */
+.numeros{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);background:#121213}
+.numeros .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.num{padding:1.6rem 1rem;display:flex;gap:.9rem;align-items:center;border-right:1px solid var(--linha)}
+.num:last-child{border-right:0}
+.num svg{color:var(--cor);flex:none}
+.num strong{display:block;font-size:1.05rem}
+.num small{color:var(--suave);font-size:.85rem}
+/* secções */
+section{padding:6.5rem 0}
+.rotulo{color:var(--cor);text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:600;margin-bottom:.8rem;display:block}
+h2{font-family:"Playfair Display",serif;font-size:clamp(2rem,4.5vw,3rem);line-height:1.1;margin-bottom:1.1rem}
+.intro{color:var(--suave);max-width:38rem;margin-bottom:3rem;font-size:1.05rem}
+.sobre{display:grid;grid-template-columns:1.05fr 1fr;gap:4rem;align-items:center}
+.sobre img{border-radius:10px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.sobre p{color:#cfccc5;margin-bottom:1rem}
+.assinatura{margin-top:1.8rem;display:flex;gap:2.5rem}
+.assinatura strong{font-family:"Playfair Display",serif;font-size:2.2rem;color:var(--cor);display:block;line-height:1}
+.assinatura small{color:var(--suave)}
+.servicos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.servico{background:var(--cartao);border:1px solid var(--linha);border-radius:10px;padding:2rem 1.6rem;transition:border-color .2s,transform .2s;display:flex;flex-direction:column}
+.servico:hover{border-color:var(--cor);transform:translateY(-4px)}
+.servico .ic{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--cor) 16%,transparent);color:var(--cor);margin-bottom:1.2rem}
+.servico h3{font-size:1.15rem;margin-bottom:.4rem}
+.servico p{color:var(--suave);font-size:.95rem;flex:1}
+.servico a{margin-top:1.2rem;color:var(--cor);font-weight:600;font-size:.92rem;display:inline-flex;align-items:center;gap:.35rem}
+.galeria{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:.9rem}
+.galeria figure{overflow:hidden;border-radius:10px}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.galeria figure:hover img{transform:scale(1.06)}
+.g1{grid-column:span 2;grid-row:span 2}
+.nota-fotos{color:#77746e;font-size:.8rem;margin-top:1rem}
+.avaliacao{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--cor) 14%,#18181a),#141415);border:1px solid var(--linha);border-radius:14px;padding:3rem}
+.grande{font-family:"Playfair Display",serif;font-size:5.5rem;line-height:1;color:var(--cor)}
+.avaliacao .estrelas{color:#f5c518;font-size:1.5rem;letter-spacing:.15em}
+.avaliacao p{color:#cfccc5;max-width:34rem;margin:.6rem 0 1.4rem}
+.contacto{display:grid;grid-template-columns:1fr 1.2fr;gap:2rem}
+.horario{background:var(--cartao);border:1px solid var(--linha);border-radius:10px;padding:1.8rem}
+.horario h3{font-size:1.1rem;margin-bottom:1rem;display:flex;align-items:center;gap:.5rem}
+.linha-h{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--linha);font-size:.95rem}
+.linha-h:last-of-type{border:0}
+.linha-h span:last-child{color:var(--suave);text-align:right}
+.linha-h.hoje span{color:var(--cor);font-weight:600}
+.dados{margin-top:1.4rem;display:grid;gap:.8rem;font-size:.95rem}
+.dados a,.dados div{display:flex;gap:.7rem;align-items:flex-start;color:#d6d3cc}
+.dados svg{color:var(--cor);flex:none;margin-top:2px}
+.mapa{border-radius:10px;overflow:hidden;border:1px solid var(--linha);min-height:380px}
+.mapa iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.6) contrast(1.05)}
+.final{text-align:center;padding:6rem 1.5rem;background:linear-gradient(180deg,rgba(10,10,11,.82),rgba(10,10,11,.92)),url("../img/tesoura.jpg") center/cover}
+.final h2{margin-bottom:1.6rem}
+footer{color:#7d7a74;font-size:.85rem;padding:2.5rem 0 8rem;border-top:1px solid var(--linha)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+/* barra da oferta (só na pré-visualização) */
+.oferta{position:fixed;left:50%;transform:translateX(-50%);bottom:1rem;z-index:30;width:min(680px,calc(100% - 2rem));background:#fbf7ee;color:#1b1a17;border-radius:12px;padding:.85rem .9rem .85rem 1.2rem;display:flex;align-items:center;gap:1rem;box-shadow:0 18px 40px -12px #000c}
+.oferta p{font-size:.9rem;line-height:1.35;flex:1}
+.oferta p b{display:block;font-size:.98rem}
+.oferta a{background:#1b1a17;color:#fbf7ee;padding:.6rem 1rem;border-radius:8px;font-weight:600;font-size:.88rem;white-space:nowrap}
+.oferta button{background:none;border:0;font-size:1.3rem;color:#77746e;cursor:pointer;padding:0 .2rem}
+/* barra móvel */
+.barra{display:none}
+@media (max-width:860px){
+ .menu{display:none}
+ .sobre,.contacto,.avaliacao{grid-template-columns:1fr}
+ .sobre{gap:2.2rem}
+ .galeria{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+ .g1{grid-column:span 2}
+ .avaliacao{padding:2rem;gap:1rem}
+ .num{border-right:0;border-bottom:1px solid var(--linha)}
+ section{padding:4.5rem 0}
+ .barra{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;bottom:0;left:0;right:0;z-index:25;background:#141415;border-top:1px solid var(--linha)}
+ .barra a{display:flex;flex-direction:column;align-items:center;gap:.2rem;padding:.65rem 0;font-size:.75rem;color:#d6d3cc}
+ .barra a svg{width:22px;height:22px}
+ .barra a.wa{color:#3ddc84}
+ .oferta{bottom:4.6rem}
+}
 </style>
 </head>
 <body>
-<div class="demo">Pré-visualização de proposta — este não é o site oficial de 13Barbers Barber Shop. Dados públicos do Google; fotos ilustrativas.</div>
-
-<header class="topo">
-  <a class="marca" href="#">13Barbers <span>Barber Shop</span></a>
-  <a class="btn pequeno" href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener">Marcar</a>
+<header class="topo" id="topo">
+  <div class="demo">Pré-visualização de proposta — não é o site oficial de 13Barbers Barber Shop. Dados públicos do Google · fotos ilustrativas.</div>
+  <div class="wrap">
+    <a class="marca" href="#">13Barbers <span>Barber Shop</span></a>
+    <nav class="menu"><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#contactos">Contactos</a></nav>
+    <a class="btn peq" href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener">Marcar</a>
+  </div>
 </header>
 
 <div class="heroi">
-  <div>
-    <div class="estrelas"><b>★★★★★</b> 5,0 · 66 avaliações no Google</div>
-    <h1>13Barbers Barber Shop</h1>
-    <p>A sua barbearia em Braga. Corte, barba e aquele cuidado que já conhece — marque em segundos pelo WhatsApp.</p>
-    <a class="btn" href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.7L.1 24l6.4-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.5z"/></svg> Marcar pelo WhatsApp</a>
+  <div class="wrap">
+    <div class="selo" data-aos="fade-up"><b>★★★★★</b> 5,0 · 66 avaliações <span class="estado" id="estado"><i></i><span></span></span></div>
+    <h1 class="serif" data-aos="fade-up" data-aos-delay="80">13Barbers Barber Shop</h1>
+    <p data-aos="fade-up" data-aos-delay="160">Corte, barba e atendimento de confiança em Braga. Marque o seu horário em segundos pelo WhatsApp — sem esperas, sem complicações.</p>
+    <div class="acoes" data-aos="fade-up" data-aos-delay="240">
+      <a class="btn" href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.7L.1 24l6.4-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.5z"/></svg> Marcar pelo WhatsApp</a>
+      <a class="btn linha" href="#servicos">Ver serviços</a>
+    </div>
   </div>
 </div>
 
-<section id="servicos">
-  <h2>Serviços</h2>
-  <p>Os preços finais são definidos pela barbearia.</p>
-  <div class="servicos">
-    <div class="servico"><h3>Corte de cabelo</h3><p>Clássico ou moderno, à tesoura ou máquina, com acabamento.</p><span class="preco">Preço a confirmar</span></div>
-    <div class="servico"><h3>Barba</h3><p>Desenho, toalha quente e afinação à navalha.</p><span class="preco">Preço a confirmar</span></div>
-    <div class="servico"><h3>Corte + barba</h3><p>O serviço completo para sair impecável.</p><span class="preco">Preço a confirmar</span></div>
+<div class="numeros">
+  <div class="wrap">
+    <div class="num"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><div><strong>5,0 de 5 no Google</strong><small>66 avaliações de clientes</small></div></div>
+    <div class="num"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><strong id="hoje-h">Horário</strong><small>Hoje</small></div></div>
+    <div class="num"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><strong>Braga</strong><small>Calçada Real 30</small></div></div>
+  </div>
+</div>
+
+<section id="sobre">
+  <div class="wrap sobre">
+    <img src="../img/cliente.jpg" alt="Cliente na cadeira do barbeiro" loading="lazy" data-aos="fade-right">
+    <div data-aos="fade-left">
+      <span class="rotulo">A barbearia</span>
+      <h2>Mais do que um corte, um ritual.</h2>
+      <p>Na 13Barbers Barber Shop cada cliente é atendido com tempo e atenção ao detalhe — do corte clássico ao degradê mais moderno, da barba aparada ao acabamento à navalha.</p>
+      <p>Não é por acaso que somos avaliados com 5,0 estrelas por 66 clientes no Google.</p>
+      <div class="assinatura">
+        <div><strong>5,0★</strong><small>nota no Google</small></div>
+        <div><strong>66</strong><small>avaliações</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" style="background:#121213">
+  <div class="wrap">
+    <span class="rotulo">Serviços</span>
+    <h2>O que fazemos</h2>
+    <p class="intro">Os preços são confirmados na marcação.</p>
+    <div class="servicos"><div class="servico" data-aos="fade-up" data-aos-delay="0"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg></div><h3>Corte de cabelo</h3><p>Clássico, degradê ou à tesoura — sempre com lavagem e finalização.</p><a href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener">Marcar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="servico" data-aos="fade-up" data-aos-delay="80"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21c3-3 6-4 9-4"/><path d="m14 4 6 6-8 8-6-6z"/></svg></div><h3>Barba</h3><p>Desenho, toalha quente e acabamento à navalha.</p><a href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener">Marcar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="servico" data-aos="fade-up" data-aos-delay="160"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div><h3>Corte + barba</h3><p>O serviço completo para sair impecável.</p><a href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener">Marcar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="servico" data-aos="fade-up" data-aos-delay="240"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/></svg></div><h3>Corte júnior</h3><p>Para os mais novos, com paciência e bom ambiente.</p><a href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener">Marcar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
   </div>
 </section>
 
 <section id="galeria">
-  <h2>Galeria</h2>
-  <p>Os nossos trabalhos.</p>
-  <div class="galeria">
-    <div class="foto">Foto real do espaço</div><div class="foto">Foto de corte</div>
-    <div class="foto">Foto de barba</div><div class="foto">Foto da equipa</div>
-  </div>
-  <p class="nota-fotos">Espaços reservados: na versão final entram as fotos da própria barbearia.</p>
-</section>
-
-<section id="contactos">
-  <h2>Onde estamos</h2>
-  <p>Calçada Real 30, Braga</p>
-  <div class="info">
-    <div class="horario">
-      <div><span>Terça a sábado</span><span>09:00 – 20:00</span></div>
-      <div><span>Domingo e segunda</span><span>Encerrado</span></div>
+  <div class="wrap">
+    <span class="rotulo">Galeria</span>
+    <h2>O nosso trabalho</h2>
+    <div class="galeria">
+      <figure class="g1" data-aos="zoom-in"><img src="../img/navalha.jpg" alt="Barba à navalha" loading="lazy"></figure>
+      <figure data-aos="zoom-in" data-aos-delay="80"><img src="../img/ferramentas.jpg" alt="Ferramentas de barbeiro" loading="lazy"></figure>
+      <figure data-aos="zoom-in" data-aos-delay="160"><img src="../img/tesoura.jpg" alt="Corte à tesoura" loading="lazy"></figure>
+      <figure data-aos="zoom-in" data-aos-delay="240"><img src="../img/acabamento.jpg" alt="Acabamento" loading="lazy"></figure>
+      <figure data-aos="zoom-in" data-aos-delay="320"><img src="../img/heroi.jpg" alt="Espaço da barbearia" loading="lazy"></figure>
     </div>
-    <iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=13Barbers%20Barber%20Shop%2C%20Cal%C3%A7ada%20Real%2030%2C%20Braga&output=embed"></iframe>
+    <p class="nota-fotos">Fotos ilustrativas — na versão final entram as fotos da própria barbearia.</p>
   </div>
 </section>
 
-<div class="cta">
-  <h2>Pronto para o próximo corte?</h2>
-  <a class="btn" href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.7L.1 24l6.4-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.5z"/></svg> Falar no WhatsApp</a>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="avaliacao" data-aos="fade-up">
+      <div><div class="grande">5,0</div><div class="estrelas">★★★★★</div></div>
+      <div>
+        <span class="rotulo">O que dizem os clientes</span>
+        <h2 style="margin-bottom:.2rem">66 avaliações no Google</h2>
+        <p>Quem experimenta, volta. Leia as opiniões de quem já passou pela nossa cadeira.</p>
+        <a class="btn linha" href="https://www.google.com/maps/search/?api=1&amp;query=13Barbers%20Barber%20Shop%20Cal%C3%A7ada%20Real%2030%2C%20Braga" target="_blank" rel="noopener">Ver avaliações no Google <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contactos" style="background:#121213">
+  <div class="wrap">
+    <span class="rotulo">Visite-nos</span>
+    <h2>Onde estamos</h2>
+    <div class="contacto">
+      <div class="horario" data-aos="fade-up">
+        <h3><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Horário</h3>
+        <div class="linha-h" data-dias="1,2,3,4,5"><span>Terça a sábado</span><span>09:00 – 20:00</span></div>
+        <div class="linha-h" data-dias="0,6"><span>Domingo e segunda</span><span>Encerrado</span></div>
+        <div class="dados">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=13Barbers%20Barber%20Shop%20Cal%C3%A7ada%20Real%2030%2C%20Braga" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Calçada Real 30, Braga</span></a>
+          <a href="tel:+351910608451"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>+351 910 608 451</span></a>
+        </div>
+      </div>
+      <div class="mapa" data-aos="fade-up" data-aos-delay="100">
+        <iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=13Barbers%20Barber%20Shop%2C%20Cal%C3%A7ada%20Real%2030%2C%20Braga&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="final">
+  <span class="rotulo">Marcações</span>
+  <h2 class="serif">Pronto para o próximo corte?</h2>
+  <a class="btn" href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.7L.1 24l6.4-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.5z"/></svg> Marcar pelo WhatsApp</a>
 </div>
 
-<footer>13Barbers Barber Shop · Calçada Real 30, Braga<br>Telefone: <a href="tel:+351910608451">+351 910 608 451</a></footer>
+<footer><div class="wrap"><span>© 13Barbers Barber Shop · Calçada Real 30, Braga</span><span>Telefone: <a href="tel:+351910608451">+351 910 608 451</a></span></div></footer>
 
-<a class="flutuante" href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.7L.1 24l6.4-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.5z"/></svg></a>
+<nav class="barra">
+  <a href="tel:+351910608451"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Ligar</a>
+  <a class="wa" href="https://wa.me/351910608451?text=Ol%C3%A1%21%20Gostava%20de%20marcar%20um%20hor%C3%A1rio%20na%2013Barbers%20Barber%20Shop." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.8 17.7L.1 24l6.4-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.5z"/></svg> WhatsApp</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=13Barbers%20Barber%20Shop%20Cal%C3%A7ada%20Real%2030%2C%20Braga" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> Como chegar</a>
+</nav>
+
+<div class="oferta" id="oferta">
+  <p><b>Gostou? Este site pode ser da 13Barbers Barber Shop.</b>Domínio próprio, alojamento e alterações por €89/ano.</p>
+  <a href="../oferta/?n=13Barbers%20Barber%20Shop">Ver o que inclui</a>
+  <button aria-label="Fechar" onclick="document.getElementById('oferta').remove()">×</button>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({duration:700,once:true,offset:60});
+var topo=document.getElementById('topo');
+addEventListener('scroll',function(){topo.classList.toggle('solido',scrollY>40)});
+// aberto agora? (hora de Portugal)
+var H=[[], [[540, 1200]], [[540, 1200]], [[540, 1200]], [[540, 1200]], [[540, 1200]], []];
+var agora=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Lisbon'}));
+var d=(agora.getDay()+6)%7, m=agora.getHours()*60+agora.getMinutes();
+var hoje=H[d], aberto=hoje.some(function(i){return m>=i[0]&&m<i[1]});
+function fmt(x){return String(Math.floor(x/60)).padStart(2,'0')+':'+String(x%60).padStart(2,'0')}
+var el=document.getElementById('estado');
+el.className='estado '+(aberto?'aberto':'fechado');
+el.lastChild.textContent=aberto?'Aberto agora':'Fechado agora';
+document.getElementById('hoje-h').textContent=hoje.length?hoje.map(function(i){return fmt(i[0])+' – '+fmt(i[1])}).join(' · '):'Encerrado';
+document.querySelectorAll('.linha-h').forEach(function(l){if(l.dataset.dias.split(',').indexOf(String(d))>=0)l.classList.add('hoje')});
+</script>
 </body>
 </html>
